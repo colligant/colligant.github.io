@@ -4,7 +4,14 @@ layout: "about"
 ---
 
 *year in review  / yir in rəˈvyo͞o / • Granular account of accomplishments*
+
 # **FY 2026 (Oct '25 - )**
+- Developed a JupyterHub to host WIEMIP data (~60Tb, so not massive, but also not an amount you want people to download!), along with a Python API to reconcile different data formats and allow for _really simple_ intermodel comparison
+- Substantially modified the LPJ-EOSIM ecosystem to support simulation versioning, better reproducibility, automatic publication of new model runs to the cloud, better I/O behavior, and containerization. This new harness was used to run simulations for WIEMIP, NMIP, and TRENDY, with more to come.
+- Designed and administered the WIEMIP cloud storage infrastructure using terraform
+- Developed the WIEMIP data request - a public Airtable similar to CMIP's data request
+- Finished the addition of the SPITFIRE fire module in LPJ
+- Leaned into agentic development for languages and software that I'm familiar with. Decided that observability, validation metrics, and testing are essential to driving workflows
 - Began implementing WIEMIP
 - Wrote a bitwise regression test harness for LPJ
 - Refactored the operational pipeline for LPJ to make output generation and requests easier, also transferred to an entirely `python` (non-cli) based API

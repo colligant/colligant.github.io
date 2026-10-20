@@ -1,0 +1,75 @@
+% Source for static/cv.pdf. Lives outside static/ and content/, so Hugo never publishes it.
+% Build: ./cv/build.sh
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[sfdefault]{roboto}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\hypersetup{pdftitle={Thomas Colligan CV}, pdfauthor={Thomas Colligan}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+
+% \cvsection{TITLE}: bold caps heading with a rule underneath
+\newcommand{\cvsection}[1]{%
+  \vspace{14pt}{\bfseries #1}\par
+  \vspace{4pt}{\color{gray}\hrule}\vspace{8pt}}
+
+% \entry{Organization}{Location}{Role or degree}{Dates}
+\newcommand{\entry}[4]{%
+  {\bfseries #1}\hfill{\bfseries #2}\par
+  {\itshape #3}\hfill{\itshape #4}\par
+  \vspace{10pt}}
+
+\begin{document}
+
+\begin{center}
+  {\bfseries Thomas Colligan}\\
+  {\bfseries Platform Engineer for Scientific Computing at Spark Climate Solutions}\\
+  \href{https://tcolligan.org}{tcolligan.org} | GitHub: \href{https://github.com/colligant}{github.com/colligant}
+\end{center}
+
+\cvsection{OVERVIEW \& BACKGROUND}
+
+Thomas Colligan is a scientific software developer with expertise in machine learning, high-performance
+computing, cloud computing, and software design. Currently, he's working on the Warming-Induced
+Emissions Model Intercomparison Project at Spark Climate Solutions as a Platform
+Engineer. In his day job, he manages the WIEMIP project and associated datasets,
+running validation workflows, ensuring data quality, and developing the cloud
+infrastructure to support the project. Thomas also enhances the availability,
+latency, and fidelity of biospheric carbon estimates by streaming near-real-time
+LPJ-EOSIM products to the Land Processes Distributed Active Archive Center
+(LPDAAC). Previously, he worked at NASA, operationalizing a legacy land surface
+model in support of the US Greenhouse Gas center. Before then, he was at
+University of Arizona, where he conducted basic research in machine learning and
+bioinformatics, published multiple software libraries, and mentored students. 
+
+\vspace{10pt}
+Skills/tools:
+\begin{itemize}[nosep, leftmargin=0.5in]
+  \item Python, C, Slurm, bash, R, Matlab, Docker, git,
+      PyTorch, tensorflow, huggingface, Terraform, Claude
+  \item Zarr, Icechunk, STAC
+  \item Workflow orchestration, ETL pipelines, AWS
+  \item Google Earth Engine, rasterio, QGIS, GDAL
+  \item Transformers, contrastive learning, model emulation, semantic segmentation
+\end{itemize}
+
+\vspace{10pt}
+\cvsection{EDUCATION \& EXPERIENCE}
+
+\entry{Spark Climate Solutions}{College Park, MD}{Platform Engineer for Scientific Computing}{Oct 2025 - Present}
+\entry{UMD CMNS-ESSIC / NASA GSFC}{College Park, MD}{Assistant Research Scientist}{Jul 2023 - Oct 2025}
+\entry{University of Arizona}{Tucson, Arizona}{Research Scientist}{Oct 2022 - Feb 2023}
+\entry{University of Montana}{Missoula, MT}{Research Scientist}{Jan 2021 - Oct 2022}
+\entry{University of Montana}{Missoula, MT}{MS, Computer Science}{Sep 2018 - Dec 2020}
+\entry{University of Montana}{Missoula, MT}{BA, Physics, magna cum laude, minor Computer Science}{Sep 2013 - Aug 2018}
+
+\cvsection{PUBLICATIONS}
+
+See \href{https://scholar.google.com/citations?user=e9mx3HcAAAAJ&hl=en}{\color{blue}\underline{https://scholar.google.com/citations?user=e9mx3HcAAAAJ\&hl=en}}.
+
+\end{document}

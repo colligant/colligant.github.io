@@ -1,0 +1,93 @@
+% One-page resume, condensed from cv.tex. Lives outside static/ and content/, so Hugo never publishes it.
+% Build: ./cv/build.sh
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage[sfdefault]{roboto}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\hypersetup{pdftitle={Thomas Colligan Resume}, pdfauthor={Thomas Colligan}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\setlist[itemize]{nosep, leftmargin=0.2in, topsep=2pt}
+
+% \cvsection{TITLE}: bold caps heading with a rule underneath
+\newcommand{\cvsection}[1]{%
+  \vspace{10pt}{\bfseries #1}\par
+  \vspace{3pt}{\color{gray}\hrule}\vspace{6pt}}
+
+% \entry{Organization}{Location}{Role or degree}{Dates}
+\newcommand{\entry}[4]{%
+  {\bfseries #1}\hfill{\bfseries #2}\par
+  {\itshape #3}\hfill{\itshape #4}\par}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Thomas Colligan}\\[2pt]
+  Platform Engineer for Scientific Computing\\[2pt]
+  \href{https://tcolligan.org}{tcolligan.org} | \href{https://github.com/colligant}{github.com/colligant}
+  | \href{https://scholar.google.com/citations?user=e9mx3HcAAAAJ&hl=en}{Google Scholar}
+\end{center}
+
+\cvsection{SUMMARY}
+
+Scientific software developer working across machine learning, high-performance computing, cloud
+infrastructure, and software design. Builds and runs the LPJ-EOSIM land model and the data
+platforms around it for model intercomparison and near-real-time carbon monitoring.
+
+\cvsection{EXPERIENCE}
+
+\entry{Spark Climate Solutions}{College Park, MD}{Platform Engineer for Scientific Computing}{Oct 2025 - Present}
+\begin{itemize}
+  \item Manage the Warming-Induced Emissions Model Intercomparison Project (WIEMIP) and its datasets:
+        validation workflows, data quality, and the public data request
+  \item Built a JupyterHub and Python API serving $\sim$60 TB of WIEMIP data, reconciling model formats
+        for simple intermodel comparison; designed the cloud storage in Terraform
+  \item Rebuilt the LPJ-EOSIM harness for versioned, reproducible, containerized runs with automatic
+        cloud publication; used for WIEMIP, NMIP, and TRENDY simulations
+  \item Added an interactive nitrogen cycle and the SPITFIRE fire module to LPJ-EOSIM, and wrote a
+        bitwise regression test harness
+  \item Stream near-real-time LPJ-EOSIM products to NASA's LP DAAC
+\end{itemize}
+
+\vspace{6pt}
+\entry{UMD CMNS-ESSIC / NASA GSFC}{College Park, MD}{Assistant Research Scientist}{Jul 2023 - Oct 2025}
+\begin{itemize}
+  \item Operationalized the legacy LPJ-EOSIM land surface model for the US Greenhouse Gas Center
+  \item Sped up LPJ-EOSIM up to $\sim$100x by reworking I/O for the GPFS filesystem on NCCS Discover
+  \item Built the Python package and Terraform-provisioned AWS pipeline that publish land CO$_2$
+        products to LP DAAC
+  \item Rewrote untested R distribution tooling as a tested Python API ($\sim$12k LOC); orchestrated
+        workflows with Prefect and Dask on Slurm
+  \item Submitted LPJ-EOSIM to TRENDY v13 and v14 for the Global Carbon Budget; wrote the 44-page
+        process description behind the LP DAAC CO$_2$ ATBD
+  \item Plenary talk at the ICOS 2024 Science Conference; Co-PI on a funded grant
+\end{itemize}
+
+\vspace{6pt}
+\entry{University of Arizona / University of Montana}{Tucson, AZ / Missoula, MT}{Research Scientist}{Jan 2021 - Feb 2023}
+\begin{itemize}
+  \item Basic research in machine learning and bioinformatics; published multiple software libraries
+        and mentored students
+\end{itemize}
+
+\cvsection{EDUCATION}
+
+\entry{University of Montana}{Missoula, MT}{MS, Computer Science}{Dec 2020}
+\vspace{4pt}
+\entry{University of Montana}{Missoula, MT}{BA, Physics, magna cum laude, minor Computer Science}{Aug 2018}
+
+\cvsection{SKILLS}
+
+\begin{itemize}
+  \item \textbf{Languages:} Python, C, R, Matlab, bash
+  \item \textbf{HPC \& cloud:} Slurm, AWS, Terraform, Docker, Prefect, Dask, git
+  \item \textbf{Data:} Zarr, Icechunk, STAC, GDAL, rasterio, QGIS, Google Earth Engine, ETL pipelines
+  \item \textbf{ML:} PyTorch, TensorFlow, Hugging Face; transformers, contrastive learning, emulation, segmentation
+\end{itemize}
+
+\end{document}

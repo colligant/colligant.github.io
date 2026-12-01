@@ -1,0 +1,60 @@
+{{- /* Footnote preview: hover (mouse) or tap (touch) a footnote ref to see its text in place. */ -}}
+<script>
+(function () {
+    var refs = document.querySelectorAll('.post-content .footnote-ref');
+    if (!refs.length) return;
+
+    var popup = null, owner = null, hideTimer = null;
+
+    function hide() {
+        if (popup) popup.remove();
+        popup = owner = null;
+    }
+
+    function show(ref) {
+        clearTimeout(hideTimer);
+        if (owner === ref) return;
+        hide();
+        var note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
+        if (!note) return;
+        popup = document.createElement('div');
+        popup.className = 'fn-popup';
+        popup.innerHTML = note.innerHTML;
+        popup.addEventListener('mouseenter', function () { clearTimeout(hideTimer); });
+        popup.addEventListener('mouseleave', scheduleHide);
+        document.body.appendChild(popup);
+        owner = ref;
+
+        var r = ref.getBoundingClientRect();
+        var w = popup.offsetWidth, h = popup.offsetHeight;
+        var left = Math.max(16, Math.min(r.left + r.width / 2 - w / 2, window.innerWidth - w - 16));
+        var top = r.bottom + 8;
+        if (top + h > window.innerHeight - 8 && r.top - h - 8 > 0) top = r.top - h - 8;
+        popup.style.left = (left + window.scrollX) + 'px';
+        popup.style.top = (top + window.scrollY) + 'px';
+    }
+
+    function scheduleHide() {
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(hide, 250);
+    }
+
+    refs.forEach(function (ref) {
+        ref.addEventListener('mouseenter', function () { show(ref); });
+        ref.addEventListener('mouseleave', scheduleHide);
+        ref.addEventListener('click', function (e) {
+            // Touch: tap toggles the preview instead of jumping to the bottom.
+            if (window.matchMedia('(hover: none)').matches) {
+                e.preventDefault();
+                owner === ref ? hide() : show(ref);
+            }
+        });
+    });
+
+    document.addEventListener('click', function (e) {
+        if (popup && !popup.contains(e.target) && !e.target.closest('.footnote-ref')) hide();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+    window.addEventListener('resize', hide);
+})();
+</script>

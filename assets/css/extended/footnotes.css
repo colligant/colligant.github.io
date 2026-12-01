@@ -1,0 +1,48 @@
+/* Footnotes: small refs, hover/tap preview popup (see layouts/partials/extend_footer.html) */
+
+.post-content .footnote-ref {
+    font-size: 0.75em;
+    padding: 0 0.15em;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.post-content sup {
+    line-height: 0;
+}
+
+.post-content .footnotes {
+    font-size: 0.9em;
+    color: var(--secondary);
+}
+
+.post-content .footnotes li:target {
+    background: var(--code-bg);
+    border-radius: 4px;
+}
+
+.post-content [id^="fn"] {
+    scroll-margin-top: 4rem;
+}
+
+.fn-popup {
+    position: absolute;
+    z-index: 100;
+    max-width: min(28rem, calc(100vw - 2rem));
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--content);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+}
+
+.fn-popup p {
+    margin: 0;
+}
+
+.fn-popup .footnote-backref {
+    display: none;
+}

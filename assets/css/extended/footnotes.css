@@ -7,8 +7,12 @@
     box-shadow: none;
 }
 
+/* Raise with position, not vertical-align, so the superscript can't grow the line box */
 .post-content sup {
     line-height: 0;
+    vertical-align: baseline;
+    position: relative;
+    top: -0.5em;
 }
 
 .post-content .footnotes {

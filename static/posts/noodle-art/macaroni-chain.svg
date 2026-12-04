@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 3 966 61" role="img" aria-label="A line of golden elbow macaroni">
+  <defs>
+    <g id="elbow">
+      <path d="M7 20C7 3 18-11 34-12c16-1 27 7 31 18l-15 7C46 6 42 3 35 4c-8 1-12 8-12 16Z" fill="#edba61" stroke="#b77b35" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M11 15C14 3 21-6 33-8c9-1 17 2 22 7" fill="none" stroke="#fff0bd" stroke-opacity=".64" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M23 13c2-6 6-10 12-11 5-1 10 1 13 5" fill="none" stroke="#bc813c" stroke-opacity=".45" stroke-width=".9" stroke-linecap="round"/>
+      <ellipse cx="15" cy="20" rx="8" ry="3.7" fill="#f5c875" stroke="#b77b35" stroke-width="1.05"/>
+      <ellipse cx="15" cy="20.2" rx="5.4" ry="2.05" fill="#aa6d34"/>
+      <ellipse cx="57.6" cy="9.8" rx="8.3" ry="3.8" transform="rotate(-25 57.6 9.8)" fill="#f4c879" stroke="#b77b35" stroke-width="1.05"/>
+      <ellipse cx="57.7" cy="9.9" rx="5.8" ry="2.25" transform="rotate(-25 57.7 9.9)" fill="#a96c34"/>
+    </g>
+  </defs>
+  <use href="#elbow" transform="translate(8 27) rotate(-9 35 5)"/>
+  <use href="#elbow" transform="translate(71 36) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(134 26) rotate(-9 35 5)"/>
+  <use href="#elbow" transform="translate(197 37) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(260 27) rotate(-12 35 5)"/>
+  <use href="#elbow" transform="translate(323 36) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(386 26) rotate(-9 35 5)"/>
+  <use href="#elbow" transform="translate(449 37) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(512 27) rotate(-12 35 5)"/>
+  <use href="#elbow" transform="translate(575 36) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(638 26) rotate(-9 35 5)"/>
+  <use href="#elbow" transform="translate(701 37) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(764 27) rotate(-12 35 5)"/>
+  <use href="#elbow" transform="translate(827 36) rotate(173 35 5)"/>
+  <use href="#elbow" transform="translate(890 26) rotate(-9 35 5)"/>
+</svg>

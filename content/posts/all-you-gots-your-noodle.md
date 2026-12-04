@@ -4,6 +4,8 @@ date = 2026-12-03
 draft = false
 +++
 
+![](/posts/noodle-art/macaroni-chain.svg)
+
 Coding agents are wonderful: start with an idea, flesh it out, and arrive at a
 solution, one that would've taken your grad-school self days or even weeks of
 implementation and debugging. The technical skills (do you even know PyTorch,
@@ -22,7 +24,6 @@ Finally - Claude/Codex isn't going to sit there in a vacuum and generate new ide
 
 
 _Note: Reading widely and thinking deeply have always been necessary. It's just that now the code writing skills that used to be necessary are not_
-
 
 [^1]: For example, Fable 5.2 one shotted a 50% speedup in decades old land surface model code for me. I would've never have the time or motivation (or even the smarts) to throw myself at a problem like that.
 [^2]: Or AI psychosis? 

@@ -76,7 +76,7 @@ modelers as errors appeared. This leads to my second lesson:
 > how you'll communicate any inconsistencies with modelers. How will you know
 > if a model's submission is incorrect?  What is your acceptance criteria? How
 > will you version your data? How will you communicate with modelers (email,
-> custom website, other)?
+> custom website, other)? 
 
 Ideally, encode the answers to the above questions in code and then run them
 nightly against your archive[^4]. We flagged data if there
@@ -85,7 +85,7 @@ and future runs had a large discontinuity. Versioning was taken care of by
 Wasabi object versioning, which was nice, but I still spent time making sure I
 knew the exact provenance of all validation artifacts. I built a validation
 viewer that I could use to spotcheck data for anomalies and behavior that was
-acceptable but strange.
+acceptable but strange. In the future, I'd create a unit-checker agent that would run on each submission and flag it if the data were incorrect.
 
 The two points above encompass the biggest roadblocks that are visible in the rearview mirror. There were many smaller ones not worth mentioning here. There are also a couple of decisions I made up front that made WIEMIP more successful.
 

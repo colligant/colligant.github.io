@@ -5,7 +5,7 @@ draft = false
 +++
 
 One of my recent projects involved running our flagship carbon model at a 1km (0.0083°) resolution. Models like these are usually run at ~50km (0.5°),
-so this represents a significant scale up - a **3600x**<small>[^1]</small> increase in resolution and three orders of magnitude more simulations.
+so this represents a significant scale up - a **3600x**[^1] increase in resolution and three orders of magnitude more simulations.
 Accomplishing this took model optimizations in C, HPC engineering, tens of TBs of storage and ~50 CPU _years_ of compute. The scale of the problem exposed
 weaknesses in our infrastructure whose solutions will keep accelerating our analyses into the future.
 
@@ -130,7 +130,7 @@ window.addEventListener('load', async () => {
 ### LPJ-Earth Observation SIMulator (LPJ-EOSIM)
 LPJ-EOSIM is complex, requiring thousands of calibration steps before being able to model real-world quantities
 accurately. Once it's properly "spun-up", it can be used to estimate some important quantities, like how much CO<sub><small>2</small></sub> is absorbed by land vegetation every
-year<small>[^2]</small>. 
+year[^2]. 
 LPJ has been around for ~25 years and historically has been run at a 0.5° (~50km) resolution, mostly for computational and
 input data resolution issues. 
 
@@ -139,13 +139,13 @@ When I started at NASA, LPJ could only run with monthly datasets as input and ev
 LPJ's I/O scheme combined with GPFS didn't work with daily datasets. Using it on a 1km daily dataset would've been impossible and wasn't on the horizon.
 
 I refactored the I/O module in LPJ to play a little more nicely with GPFS and rechunked the input netCDFs to align with our loading strategy.
-These modifications meant a global run<small>[^3]</small> now completed in ~20 minutes and was CPU-bound<small>[^4]</small>. 
+These modifications meant a global run[^3] now completed in ~20 minutes and was CPU-bound[^4]. 
 The model was sped up ~100x on monthly datasets and went from being unusable with daily datasets to being fast. 
 
 With these optimizations in hand running on a global 1km dataset was possible.
-At this point, the engineering switched from C development to workflow orchestration on Discover<small>[^5]</small>.
+At this point, the engineering switched from C development to workflow orchestration on Discover[^5].
 
-Some back of the envelope calculations<small>[^6]</small> had the number of simulations in the thousands.
+Some back of the envelope calculations[^6] had the number of simulations in the thousands.
 The scope of this was far greater than any number of simulations that we needed to run before - we'd do maybe 20 or so simulations at a time on a few different driver sets.
 
 ### LPJ parallelization and splitting the CHELSA meteorology

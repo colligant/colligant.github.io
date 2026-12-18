@@ -33,61 +33,55 @@
   | \href{https://scholar.google.com/citations?user=e9mx3HcAAAAJ&hl=en}{Google Scholar}
 \end{center}
 
-\cvsection{SUMMARY}
-
-Scientific software developer working across machine learning, high-performance computing, cloud
-infrastructure, and software design. Builds and runs the LPJ-EOSIM land model and the data
-platforms around it for model intercomparison and near-real-time carbon monitoring.
-
 \cvsection{EXPERIENCE}
 
-\entry{Spark Climate Solutions}{College Park, MD}{Platform Engineer for Scientific Computing}{Oct 2025 - Present}
+\entry{Spark Climate Solutions}{Remote}{Platform Engineer for Scientific Computing}{Oct 2025 - Present}
 \begin{itemize}
-  \item Manage the Warming-Induced Emissions Model Intercomparison Project (WIEMIP) and its datasets:
-        validation workflows, data quality, and the public data request
-  \item Built a JupyterHub and Python API serving $\sim$60 TB of WIEMIP data, reconciling model formats
-        for simple intermodel comparison; designed the cloud storage in Terraform
-  \item Rebuilt the LPJ-EOSIM harness for versioned, reproducible, containerized runs with automatic
-        cloud publication; used for WIEMIP, NMIP, and TRENDY simulations
-  \item Added an interactive nitrogen cycle and the SPITFIRE fire module to LPJ-EOSIM, and wrote a
-        bitwise regression test harness
-  \item Stream near-real-time LPJ-EOSIM products to NASA's LP DAAC
+  \item Built the cloud data platform for the Warming-Induced Emissions Model Intercomparison Project
+        (WIEMIP): a JupyterHub and Python API over $\sim$120 TB of multi-model output that reconciles
+        model formats for direct intercomparison; designed and run its cloud storage in Terraform
+  \item Coordinated 20+ international modeling teams: built the protocol,
+      variable request, and distribution/ingest mechanisms for WIEMIP data,
+	coordinated and led biweekly meetings with 50+ attendees, managed
+	relationships and email listservs
+  \item Used AWS Batch \& related tech to run validation and QA workflows across
+      the 120+ TB archive
+  \item Built a land surface model run harness for versioned, containerized, reproducible runs that publish to
+        the cloud automatically, with bitwise regression tests
+  \item Extensively developed the LPJ-EOSIM land surface model in C; wrote in a new fire
+      and nitrogen submodule; used in multiple high profile modeling studies
 \end{itemize}
 
 \vspace{6pt}
 \entry{UMD CMNS-ESSIC / NASA GSFC}{College Park, MD}{Assistant Research Scientist}{Jul 2023 - Oct 2025}
 \begin{itemize}
-  \item Operationalized the legacy LPJ-EOSIM land surface model for the US Greenhouse Gas Center
-  \item Sped up LPJ-EOSIM up to $\sim$100x by reworking I/O for the GPFS filesystem on NCCS Discover
-  \item Built the Python package and Terraform-provisioned AWS pipeline that publish land CO$_2$
-        products to LP DAAC
-  \item Rewrote untested R distribution tooling as a tested Python API ($\sim$12k LOC); orchestrated
-        workflows with Prefect and Dask on Slurm
-  \item Submitted LPJ-EOSIM to TRENDY v13 and v14 for the Global Carbon Budget; wrote the 44-page
-        process description behind the LP DAAC CO$_2$ ATBD
-  \item Plenary talk at the ICOS 2024 Science Conference; Co-PI on a funded grant
+  \item Operationalized a legacy land carbon model (LPJ-EOSIM) for the US Greenhouse Gas Center; built
+        the Python package and Terraform-provisioned AWS pipeline that publish its CO$_2$ products to
+        LP DAAC
+  \item Sped up model runs up to $\sim$100x by reworking I/O access patterns for GPFS on NCCS Discover
+  \item Designed Python API for legacy land surface model, orchestrated workflows with Prefect and Dask on Slurm
 \end{itemize}
 
 \vspace{6pt}
 \entry{University of Arizona / University of Montana}{Tucson, AZ / Missoula, MT}{Research Scientist}{Jan 2021 - Feb 2023}
 \begin{itemize}
-  \item Basic research in machine learning and bioinformatics; published multiple software libraries
-        and mentored students
+  \item ML research in bioinformatics; published multiple software libraries and mentored students
 \end{itemize}
 
 \cvsection{EDUCATION}
 
-\entry{University of Montana}{Missoula, MT}{MS, Computer Science}{Dec 2020}
-\vspace{4pt}
-\entry{University of Montana}{Missoula, MT}{BA, Physics, magna cum laude, minor Computer Science}{Aug 2018}
+{\bfseries University of Montana}, MS, Computer Science\hfill{\itshape Dec 2020}\par
+\vspace{2pt}
+{\bfseries University of Montana}, BA, Physics, magna cum laude, minor Computer Science\hfill{\itshape Aug 2018}\par
 
 \cvsection{SKILLS}
 
 \begin{itemize}
-  \item \textbf{Languages:} Python, C, R, Matlab, bash
-  \item \textbf{HPC \& cloud:} Slurm, AWS, Terraform, Docker, Prefect, Dask, git
-  \item \textbf{Data:} Zarr, Icechunk, STAC, GDAL, rasterio, QGIS, Google Earth Engine, ETL pipelines
-  \item \textbf{ML:} PyTorch, TensorFlow, Hugging Face; transformers, contrastive learning, emulation, segmentation
+  \item \textbf{Cloud \& infrastructure:} AWS (Batch, ParallelCluster), Terraform, Docker, JupyterHub, git
+  \item \textbf{Data \& geospatial:} Zarr, Icechunk, STAC, netCDF, xarray, GDAL, rasterio, Google Earth Engine, QGIS
+  \item \textbf{Workflows \& HPC:} Prefect, Dask, Slurm, GPFS, ETL pipelines,
+      Claude
+  \item \textbf{Languages \& ML:} Python, C, R, bash, Matlab; PyTorch, TensorFlow, Hugging Face
 \end{itemize}
 
 \end{document}
